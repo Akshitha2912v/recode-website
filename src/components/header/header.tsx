@@ -21,7 +21,7 @@ const HeaderContent = () => {
         className="gradient__text"
       >
         <ParticlesComponent />
-        Level Up Skills with <br /> recode hive
+        Open source made practical
       </motion.h1>
       <motion.p
         initial={{ opacity: 0, x: -10 }}
@@ -35,14 +35,7 @@ const HeaderContent = () => {
         }}
         style={{ textAlign: "center" }}
       >
-        <strong>recode hive</strong> helps you get started with open-source
-        contributions. We’ve built an inclusive community with people from
-        around the world. Join us to earn while learning .<br />
-        <span style={{ color: "#e44d26", fontWeight: "bold" }}>
-          everything made simpler and more practical.
-        </span>
-        <br></br>
-        <br></br>
+        Build real projects, contribute to open source, and grow with developers around the world.
       </motion.p>
 
       <div className="chh__header-content__input">
